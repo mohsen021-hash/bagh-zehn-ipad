@@ -1,4 +1,4 @@
-const CACHE = 'bagh-zehn-ipad-v3';
+const CACHE = 'bagh-zehn-ipad-v4';
 const FILES = [
   './',
   './index.html',
